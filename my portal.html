@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex David | Portfolio</title>
+    <!-- linking -->
+    <link href="/css/bootstrap.css" rel="stylesheet">
+    <script src="js/bootstrap.js"></script>
+    <style>
+        :root {
+            --accent-color: #ffc107; /* Yellow from your electronics site */
+        }
+        body {
+            background-color: #0f0f0f;
+            color: #ffffff;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.9) !important;
+            border-bottom: 1px solid #333;
+        }
+        .hero-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+        }
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border: 5px solid var(--accent-color);
+            border-radius: 50%;
+        }
+        .project-card {
+            background: #1a1a1a;
+            border: none;
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(255, 193, 7, 0.2);
+        }
+        .btn-primary {
+            background-color: var(--accent-color);
+            border: none;
+            color: #000;
+            font-weight: bold;
+        }
+        .btn-primary:hover {
+            background-color: #e0a800;
+            color: #000;
+        }
+        .skill-badge {
+            background: #333;
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            display: inline-block;
+            border: 1px solid var(--accent-color);
+        }
+        footer {
+            border-top: 1px solid #333;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">PORTFOLIO</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <img src="https://via.placeholder.com/250" alt="Your Name" class="profile-img mb-4">
+            <h1 class="display-3 fw-bold">Hi, I'm my name is <span style="color: var(--accent-color);">Alex David</span></h1>
+            <p class="lead text-secondary">Web Developer | Tech Enthusiast | UI Designer</p>
+            <div class="mt-4">
+                <a href="#computer.html" class="btn btn-primary btn-lg px-4 me-2">View Work</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg px-4">Let's Talk</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-4">About Me</h2>
+                    <p class="text-secondary">
+                        I am a passionate developer focused on building functional and beautiful digital experiences. 
+                        With a background in electronics and web technology, I love bridging the gap between hardware and software.
+                    </p>
+                    <div class="mt-4">
+                        <div class="skill-badge">HTML5</div>
+                        <div class="skill-badge">CSS3 / Bootstrap</div>
+                        <div class="skill-badge">JavaScript</div>
+                        <div class="skill-badge">UI Design</div>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center">
+                    <div class="p-5 bg-dark rounded-3 border border-secondary">
+                        <h3 class="text-warning">1+</h3>
+                        <p>Years Experience</p>
+                        <h3 class="text-warning">10+</h3>
